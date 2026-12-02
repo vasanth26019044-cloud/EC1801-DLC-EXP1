@@ -130,7 +130,7 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-<img width="1916" height="1013" alt="Screenshot 2026-11-03 144010" src="https://github.com/user-attachments/assets/d0467ca7-7276-4ed9-bd5f-8e7541539bed" />
+<img width="1916" height="1013" alt="Screenshot 2026-11-03 144010" src="https://github.com/user-attachments/assets/6e68aa3f-5a32-4525-8d1e-4b448fb92514" />
 
 
 
