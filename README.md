@@ -63,9 +63,11 @@ module tb;
         #10 $finish;
     end
 
-endmodule<img width="1916" height="1013" alt="Screenshot 2026-11-03 144010" src="https://github.com/user-attachments/assets/8c7d79ed-5b6b-4c31-9109-82218f9b828b" />
-<img width="1916" height="1013" alt="Screenshot 2026-11-03 144010" src="https://github.com/user-attachments/assets/04a5fe1a-adce-469d-85b9-d646d3f3a9cc" />
+endmodule
 
+
+    
+        
 
 
 
@@ -128,7 +130,7 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-<img width="1916" height="1013" alt="Screenshot 2026-11-03 144010" src="https://github.com/user-attachments/assets/0a25e185-7a39-48d7-b2a8-e781dcaf9057" />
+<img width="1916" height="1013" alt="Screenshot 2026-11-03 144010" src="https://github.com/user-attachments/assets/d0467ca7-7276-4ed9-bd5f-8e7541539bed" />
 
 
 
